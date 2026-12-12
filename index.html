@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZADIA Prestation de Services &amp; Tarification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primaire: #0f4c81;
+      --primaire-fonce: #09355c;
+      --accent: #0d9488;
+      --accent-fonce: #0f766e;
+      --fond: #f4f7fb;
+      --carte: #ffffff;
+      --texte: #1e293b;
+      --texte-doux: #475569;
+      --bordure: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background-color: var(--fond);
+      color: var(--texte);
+      margin: 0;
+      padding: 40px 18px;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    .conteneur {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .en-tete {
+      background: linear-gradient(135deg, var(--primaire-fonce), var(--primaire));
+      color: #ffffff;
+      padding: 36px 28px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 25px rgba(15, 76, 129, 0.14);
+    }
+
+    .en-tete h1 {
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      margin: 0 0 12px 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .en-tete p {
+      margin: 0 0 14px 0;
+      color: #e2e8f0;
+    }
+
+    .infos-offre {
+      font-size: 0.92rem;
+      color: #dbeafe;
+      margin-bottom: 20px;
+    }
+
+    .bouton {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .bouton:hover {
+      background-color: var(--accent-fonce);
+      transform: translateY(-1px);
+    }
+
+    .carte {
+      background-color: var(--carte);
+      padding: 28px;
+      border-radius: 16px;
+      border: 1px solid var(--bordure);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      margin-top: 0;
+      color: var(--primaire);
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+      border-bottom: 2px solid var(--bordure);
+      padding-bottom: 10px;
+    }
+
+    h3 {
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      margin: 20px 0 8px 0;
+      color: var(--texte);
+      font-size: 1.1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid var(--bordure);
+      padding: 11px 13px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #eff6ff;
+      color: var(--primaire);
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      font-weight: 700;
+    }
+
+    tr.total td {
+      background-color: #f8fafc;
+      font-weight: 700;
+      color: var(--primaire-fonce);
+    }
+
+    .encadre {
+      background-color: #f0fdfa;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-top: 16px;
+      color: var(--texte);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+  </style>
+</head>
+  </style>
+</head>
+<body>
+  <div class="conteneur">
+    <div class="en-tete">
+      <h1>Guide de Prestation de Service &amp; Tarification</h1>
+      <p>Fourniture de travail, d'expertise ou d'intervention contre rémunération, en autonomie, sans vente de bien matériel principal ni lien de subordination salariale.</p>
+      <div class="infos-offre">
+        <strong>Prestataire :</strong> [Votre nom ou nom commercial] &nbsp;|&nbsp;
+        <strong>Contact :</strong> [Vos coordonnées] &nbsp;|&nbsp;
+        <strong>Date :</strong> [JJ/MM/AAAA] &nbsp;|&nbsp;
+        <strong>Validité de l'offre :</strong> [ex. 30 jours]
+      </div>
+      <a class="bouton" href="#grille">Voir la grille de tarification</a>
+    </div>
+
+    <div class="carte" id="grille">
+      <h2>1. Modèle de Grille de Tarification</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Réf.</th>
+            <th>Prestation / Service</th>
+            <th>Description courte</th>
+            <th>Unité / Formule</th>
+            <th>Prix unitaire</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>P-01</strong></td>
+            <td>[Ex. Diagnostic / Audit]</td>
+            <td>Analyse des besoins + plan d'action</td>
+            <td>Forfait</td>
+            <td>[Ex. 25 000 FCFA / 150 €]</td>
+          </tr>
+          <tr>
+            <td><strong>P-02</strong></td>
+            <td>[Ex. Prestation standard]</td>
+            <td>Exécution complète + 1 révision</td>
+            <td>Mission / Jour</td>
+            <td>[Ex. 50 000 FCFA / 300 €]</td>
+          </tr>
+          <tr>
+            <td><strong>P-03</strong></td>
+            <td>[Ex. Option / Suivi]</td>
+            <td>Accompagnement ou maintenance</td>
+            <td>Heure / Mois</td>
+            <td>[Ex. 10 000 FCFA / 60 €]</td>
+          </tr>
+          <tr class="total">
+            <td colspan="4">Total Général</td>
+            <td>[Montant Total]</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="encadre">
+        <strong>Conditions de base &amp; résiliation :</strong> Acompte de 30 % à la commande, solde à la livraison. Délais et frais annexes précisés avant intervention. Résiliation possible selon modalités convenues avant ou en cours de mission (prestations réalisées dues).
+      </div>
+    </div>
+
+    <div class="carte">
+      <h2>Secteurs d'intervention</h2>
+      <ul>
+        <li><strong>Conseil :</strong> diagnostic, recommandations et accompagnement sur mesure.</li>
+        <li><strong>Informatique :</strong> configuration, assistance, organisation et dépannage.</li>
+        <li><strong>Formation :</strong> sessions pratiques pour développer les compétences.</li>
+        <li><strong>Maintenance :</strong> suivi préventif et entretien régulier.</li>
+        <li><strong>Transport :</strong> acheminement et organisation des déplacements.</li>
+        <li><strong>Logistique :</strong> coordination des flux et suivi des opérations.</li>
+        <li><strong>Nettoyage :</strong> entretien et remise en état des espaces.</li>
+        <li><strong>Services à la personne :</strong> accompagnement et aide au quotidien.</li>
+        <li><strong>Réparation :</strong> remise en état et interventions techniques ciblées.</li>
+      </ul>
+    </div>
+
+    <div class="carte">
+      <h2>2. Le Pourquoi &amp; Le Comment du Document</h2>
+      <h3>Le « Pourquoi » : À quoi sert cette grille ?</h3>
+      <ul>
+        <li><strong>Éviter les malentendus :</strong> le client sait exactement ce qui est inclus, ce qui limite les dérives de périmètre non facturées.</li>
+        <li><strong>Inspirer confiance :</strong> une structure transparente et carrée valorise immédiatement votre professionnalisme.</li>
+        <li><strong>Gagner du temps :</strong> un support standardisé accélère l'envoi de vos offres commerciales.</li>
+      </ul>
+
+      <h3>Le « Comment » : Comment exploiter cette grille ?</h3>
+      <ul>
+        <li><strong>Calculez vos charges réelles :</strong> intégrez l'ensemble de vos coûts (outils, taxes, transport) en plus de votre temps de production.</li>
+        <li><strong>Créez des forfaits progressifs :</strong> proposer une offre de base et des options complémentaires aide le client à choisir selon son budget.</li>
+        <li><strong>Formalisez l'accord :</strong> utilisez toujours cette base pour éditer un devis final comportant la mention « Bon pour accord » et une signature.</li>
+      </ul>
+    </div>
+
+    <div class="carte">
+      <h2>3. Pourquoi et Comment le Client vous Choisit</h2>
+      <h3>Pourquoi un client vous choisit (La Valeur)</h3>
+      <ul>
+        <li><strong>La spécialisation :</strong> les clients privilégient les experts qui maîtrisent précisément leur problématique plutôt que les profils trop généralistes.</li>
+        <li><strong>Le retour sur investissement (ROI) :</strong> la valeur perçue (temps gagné, chiffre d'affaires généré, sérénité) doit largement dépasser le coût de la facture.</li>
+        <li><strong>La clarté :</strong> supprimer l'incertitude sur les étapes clés et la tarification lève les principaux freins à l'achat.</li>
+        <li><strong>La preuve sociale :</strong> vos références, témoignages clients et votre réactivité initiale légitiment votre savoir-faire.</li>
+      </ul>
+
+      <h3>Comment choisir le bon positionnement tarifaire</h3>
+      <ul>
+        <li><strong>Définir le prix plancher :</strong> calculez votre Taux Journalier Moyen (TJM) en divisant vos besoins financiers mensuels par votre nombre réel de jours facturables.</li>
+        <li><strong>Évaluer le prix psychologique :</strong> analysez le marché pour vous situer correctement ; évitez le low-cost qui dégrade l'image de marque et attire des projets complexes.</li>
+        <li><strong>Facturer à la valeur :</strong> indexez vos prix sur l'impact économique ou structurel que vous apportez à l'activité de votre client plutôt que sur vos heures passées.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="carte">
+      <h2>Validation &amp; Contact direct</h2>
+      <p><strong>Prestataire :</strong> [Ton nom / nom commercial] — <strong>Tél :</strong> [+XX XX XX XX XX] — <strong>E-mail :</strong> [ton@email.com]</p>
+      <p><strong>Date :</strong> [JJ/MM/AAAA] &nbsp;|&nbsp; <strong>Offre valable :</strong> [30 jours]</p>
+      <p><strong>Mention d'accord :</strong> « Lu et approuvé — Bon pour accord » — Signature : ______________________</p>
+    </div><div class="carte">
+    </div>
+    <tr>
+            <td><strong>P-01</strong></td>
+            <td>Diagnostic / Audit</td>
+            <td>Analyse des besoins + plan d'action</td>
+            <td>Forfait</td>
+            <td id="prix-p01">25000</td>
+          </tr>
+          <tr>
+            <td><strong>P-02</strong></td>
+            <td>Prestation standard</td>
+            <td>Exécution complète + 1 révision</td>
+            <td>Mission / Jour</td>
+            <td id="prix-p02">50000</td>
+          </tr>
+          <tr>
+            <td><strong>P-03</strong></td>
+            <td>Option / Suivi</td>
+            <td>Accompagnement ou maintenance</td>
+            <td>Heure / Mois</td>
+            <td id="prix-p03">10000</td>
+          </tr>
+          <tr class="total">
+            <td colspan="4">Total Général</td>
+            <td id="total-general">0</td>
+          </tr>
+          <script>
+    function lireMontant(idCellule) {
+      const texte = document.getElementById(idCellule).textContent;
+      const chiffre = parseFloat(texte.replace(/[^0-9.,]/g, "").replace(",", "."));
+      return isNaN(chiffre) ? 0 : chiffre;
+    }
+
+    const total = lireMontant("prix-p01") + lireMontant("prix-p02") + lireMontant("prix-p03");
+    document.getElementById("total-general").textContent =
+</body>
+</html>
